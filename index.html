@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chinese Word Match (3×3)</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <div class="app">
+    <div class="topbar">
+      <div class="title">Chinese Word Match • 3×3</div>
+      <button class="hint-btn" id="hintBtn" type="button">拼音</button>
+    </div>
+
+    <div class="board">
+      <div class="grid" id="grid"></div>
+    </div>
+
+    <div class="log muted" id="log">Loading…</div>
+
+    <div class="bottombar">
+      <div class="target" id="targetWord">
+        --
+        <small>Find this word</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Overlay -->
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 class="modal-title" id="modalTitle">You found: —!</h2>
+      </div>
+
+      <div class="modal-body">
+        <div class="reveal" id="revealBox" title="Tap to reveal the picture">
+          <p id="revealText">Tap to reveal the picture!</p>
+          <img id="revealImg" alt="" />
+        </div>
+
+        <div class="modal-note">
+          (Audio is off for now — easy to add later.)
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn primary" id="nextBtn" type="button">Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
